@@ -3,6 +3,7 @@
   stdenv,
   autoPatchelfHook,
   makeWrapper,
+  alsa-lib,
   libxcb,
   libxkbcommon,
   vulkan-loader,
@@ -26,6 +27,7 @@ stdenv.mkDerivation {
 
   buildInputs = [
     stdenv.cc.cc.lib
+    alsa-lib
     libxcb
     libxkbcommon
   ];
