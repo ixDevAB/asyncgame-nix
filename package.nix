@@ -27,7 +27,6 @@ stdenv.mkDerivation {
 
   buildInputs = [
     stdenv.cc.cc.lib
-    alsa-lib
     libxcb
     libxkbcommon
   ];
@@ -47,6 +46,7 @@ stdenv.mkDerivation {
           libGL
           wayland
           fontconfig
+          alsa-lib
         ]
       }
   '';
