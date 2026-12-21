@@ -1,5 +1,5 @@
 {
-  description = "async.game: card and board games with your friends, one turn at a time";
+  description = "async.game: board and card games with friends or new opponents, one turn at a time";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
