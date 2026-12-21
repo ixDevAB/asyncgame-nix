@@ -3,6 +3,7 @@
   stdenv,
   autoPatchelfHook,
   makeWrapper,
+  alsa-lib,
   libxcb,
   libxkbcommon,
   vulkan-loader,
@@ -45,6 +46,7 @@ stdenv.mkDerivation {
           libGL
           wayland
           fontconfig
+          alsa-lib
         ]
       }
   '';
