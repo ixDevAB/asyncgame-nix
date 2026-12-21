@@ -1,6 +1,6 @@
 # async.game for Nix
 
-Card and board games with your friends, one turn at a time. This flake packages the async.game client for `x86_64-linux`.
+Board and card games with friends or new opponents, one turn at a time. This flake packages the async.game client for `x86_64-linux`.
 
 ## Play
 

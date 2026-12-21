@@ -50,7 +50,7 @@ stdenv.mkDerivation {
   '';
 
   meta = {
-    description = "Card and board games with your friends, one turn at a time";
+    description = "Board and card games with friends or new opponents, one turn at a time";
     homepage = "https://async.game";
     license = lib.licenses.unfree;
     sourceProvenance = [ lib.sourceTypes.binaryNativeCode ];
